@@ -1,0 +1,3 @@
+# CPU example, prediction and weight verification
+numpy>=1.24
+torch>=2.6

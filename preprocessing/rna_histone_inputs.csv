@@ -1,0 +1,11 @@
+cell,mark,accession,source
+K562,H3K27ac,ENCFF488FYZ,https://www.encodeproject.org/files/ENCFF488FYZ/
+K562,H3K36me3,ENCFF958BZN,https://www.encodeproject.org/files/ENCFF958BZN/
+K562,H3K4me1,ENCFF700ZWZ,https://www.encodeproject.org/files/ENCFF700ZWZ/
+K562,H3K4me3,ENCFF285EUA,https://www.encodeproject.org/files/ENCFF285EUA/
+K562,H3K9ac,ENCFF927XJD,https://www.encodeproject.org/files/ENCFF927XJD/
+GM12878,H3K27ac,ENCFF440GZA,https://www.encodeproject.org/files/ENCFF440GZA/
+GM12878,H3K36me3,ENCFF157QTL,https://www.encodeproject.org/files/ENCFF157QTL/
+GM12878,H3K4me1,ENCFF372EXQ,https://www.encodeproject.org/files/ENCFF372EXQ/
+GM12878,H3K4me3,ENCFF154XCY,https://www.encodeproject.org/files/ENCFF154XCY/
+GM12878,H3K9ac,ENCFF128UVW,https://www.encodeproject.org/files/ENCFF128UVW/
