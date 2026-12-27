@@ -18,13 +18,13 @@ See [the example and input format](example/README.md) for a description of each 
 
 ## Choose a model
 
-All 48 checkpoint files are included in [pretrained_models](pretrained_models/README.md). The [model catalog](pretrained_models/models.csv) lists their input channels in order. The cancer collection includes models beyond the 21 cases used for Figure 3A and 3C.
+All 48 checkpoint files are included in [pretrained_models](https://github.com/Littlefruitfly/BindFormer/tree/main/pretrained_models). The [model catalog](pretrained_models/models.csv) lists their input channels in order. The cancer collection includes models beyond the 21 cases used for Figure 3A and 3C.
 
 | Task | Assembly | Models | Chromatin channels |
 | --- | --- | ---: | --- |
-| `cancer` · TF binding | hg19 | 34 | DNase, averaged DNase and 2–5 histone marks |
-| `immune` · CTCF binding | GRCh38 | 5 | DNase, averaged DNase and 4–5 histone marks |
-| `rna` · RNA-associated binding | hg19 | 9 | DNase and 5 histone marks |
+| [`cancer`](https://github.com/Littlefruitfly/BindFormer/tree/main/pretrained_models/cancer) · TF binding | hg19 | 34 | DNase, averaged DNase and 2–5 histone marks |
+| [`immune`](https://github.com/Littlefruitfly/BindFormer/tree/main/pretrained_models/immune) · CTCF binding | GRCh38 | 5 | DNase, averaged DNase and 4–5 histone marks |
+| [`rna`](https://github.com/Littlefruitfly/BindFormer/tree/main/pretrained_models/rna) · RNA-associated binding | hg19 | 9 | DNase and 5 histone marks |
 
 For another case, install the full dependencies and supply the matching sequence and chromatin tracks in the [task input layout](docs/data.md). Labels are optional for a single window.
 
@@ -55,7 +55,7 @@ Each command runs one case. `train` starts from scratch and saves the checkpoint
 | [bindformer/model.py](bindformer/model.py) | Original two-branch architecture and masked loss. The class name `UNet1D` is retained for compatibility. |
 | [bindformer](bindformer/) | Task-specific training and evaluation, model selection and expected input paths |
 | [preprocessing](preprocessing/) | Signal averaging, sampling and quantile normalization |
-| [pretrained_models](pretrained_models/) | Checkpoints and channel metadata |
+| [pretrained_models](https://github.com/Littlefruitfly/BindFormer/tree/main/pretrained_models) | Checkpoints and channel metadata |
 | [example](example/) | One input window and expected predictions |
 
 This repository contains the BindFormer implementation, trained weights and a small example. Whole-genome signals, binding-label tracks, full annotation files, competing models and manuscript figure scripts are outside its scope.
